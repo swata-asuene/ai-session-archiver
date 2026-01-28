@@ -1,0 +1,9 @@
+# Logs
+logs/
+*.log
+
+# State files (tracking processed sessions)
+state/
+
+# macOS
+.DS_Store
